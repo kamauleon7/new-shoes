@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<style>
+    *{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+.main .logo img{
+    width: 150px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius:20px ;
+}
+
+.main .search-tab{
+    position: relative;
+}
+
+.main .search-tab label{
+     padding: 2px;
+     font-size: 25px;
+     color: blue;
+}
+
+.main .search-tab label:hover{
+    cursor: pointer;
+}
+
+.main .search-tab input{
+    padding: 7px;
+    width: 250px;
+    margin-right: 20px;
+    border-radius: 5px;
+    border: none;
+    
+}
+
+.main .search-tab i{
+    position: absolute;
+    right:23px;
+    top: 11px;
+    font-size: 20px;
+}
+
+
+.main .search-tab input::placeholder{
+    font-size: 16px;
+}
+.navigation{
+   background-color: white;
+   height: fit-content;
+   padding: 5px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+.navigation .home{
+    margin-left: 20px;
+}
+
+.navigation .home i{
+   font-size: 30px;
+}
+
+.navigation .home a{
+    text-decoration: none;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+.navigation ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-content: center;
+    align-items: center;
+    height: 100%;
+    
+}
+
+.navigation ul li{
+    list-style: none;
+    height: 100%;
+    vertical-align: middle;
+    padding-right: 60px;
+}
+
+.navigation ul li a{
+    text-transform: uppercase;
+    font-size: 20px;
+    text-decoration: none; 
+    color: black;
+    padding: px;
+    height: 100%;
+    padding: 10px;
+}
+
+.navigation ul li a:hover{
+      cursor: pointer;
+      background-color: rgb(219, 228, 225);
+}
+
+.history{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(244, 250, 233);
+    padding: 20px;
+}
+
+.history img{
+    width: 400px;
+    border-radius: 5px;
+}
+
+.history p{
+    font-size: 25px;
+}
+
+.history .content h1{
+    text-decoration: wavy ;
+}
+
+.head-1{
+    text-align: center;
+    margin: auto;
+    padding: 5px;
+    word-spacing: 10px;
+    letter-spacing: 2px;
+    font-size: 20px;
+    overflow: hidden;
+    color: blue;
+}
+
+.images{
+    width: 90%;
+    background: white;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 50px;
+    padding: 80px;
+}
+
+ .images p{
+    font-size:30px;
+}
+
+.images img{
+   width: 200px;
+   height: 170px;
+   border-radius: 5px;
+}
+
+.img-1,.img-2,.img-3,.img-4,.img-5,.img-6,.img-7,.img-8{
+    background: rgb(243, 240, 240);
+    width:250px;
+    text-align: center;
+    padding: 10px 2px;
+    border-radius: 5px;
+    
+}
+
+#btn{
+    padding: 3px;
+    background: grey;
+    font-size: 18px;
+}
+
+#btn:hover{
+    cursor: pointer;
+    background-color: beige;
+}
+
+.head-2{
+    text-align: center;
+    background-color: rgb(52, 78, 58);
+    margin: auto;
+    padding: 5px;
+    word-spacing: 10px;
+    letter-spacing: 2px;
+    font-size: 20px;
+    overflow: hidden;
+}
+
+.men-container{
+   width: 70%; 
+   margin: auto;
+   display: grid;
+   grid-template-columns:repeat(3,1fr) ;
+   row-gap: 50px;
+   column-gap: 50px;
+   text-align: center;
+}
+
+.men-container p{
+    font-size:30px;
+}
+
+.men-container img{
+    width: 200px;
+   height: 170px;
+   border-radius: 5px;
+}
+
+.men-container div{
+    background-color: rgb(209, 240, 164);
+}
+
+.men1,.men2,.men3,.men4,.men5,.men6,.men7,.men8{
+    width:250px;
+    text-align: center;
+    padding: 10px 2px;
+    border-radius: 5px;
+    
+}
+/* styling the start session */
+.star{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+    background-color: rgb(231, 224, 224);
+    padding: 50px;
+}
+
+.start-1{
+    height: 100%;
+    text-align: center;
+   
+}
+
+.start-1 button{
+    padding: 20px;
+    margin-top: 20%;
+    font-size: 25px;
+    border: none;
+    background-color: green;
+    cursor: pointer;
+}
+.start-2{
+    height: fit-content;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 700px;
+}
+
+#premium{
+    width: 200px;
+    border-radius: 50%;
+    margin-right: 30px;
+}
+
+/* styling the form */
+form{
+    width: 35%;
+    padding: 15px;
+    border-radius: 10px;
+    margin: auto;
+    background: linear-gradient(45deg, red, green,blue,grey);
+    text-align: left;
+}
+
+form div{
+    margin-left: 70px;
+    position: relative;
+    
+}
+
+form div i{
+    font-size: 20px;
+    position: absolute;
+    right: 75px;
+    bottom: 7px;
+    right: 100px;
+}
+
+form label{
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 2px hsl(0, 83%, 14%);
+}
+
+form input{
+    padding: 8px;
+    width: 80%;
+    border: none;
+    border-radius: 10px;
+}
+
+form input::placeholder{
+    font-size: 18px;
+}
+.checked{
+    display: flex;
+    justify-content: space-between;
+    margin-left:10px ;
+}
+#paragraph{
+    display: flex;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    margin-right: 5px;
+}
+
+.checked input{
+    width: 10px;
+}
+
+.checked a{
+    color: blue;
+    text-decoration: none;
+    font-size: larger;
+}
+
+#submit{
+    margin-left: 45%;
+    border: none;
+    padding: 10px;
+    font-size: 20px;
+    color: blue;
+    border-radius: 5px;
+    transition: 500ms;
+    cursor: pointer;
+}
+
+#submit:active{
+background-color: rgb(39, 75, 105);
+}
+
+@media(max-width:750px){
+    .main{
+        display: block;
+        width: 100%;
+    }
+
+    .main .logo img{
+    width: 100px;
+    }
+    .main .search-tab i{
+     visibility: hidden;
+    }
+   .navigation{
+    display: block;
+    width: 100%;
+    text-align: center;
+   } 
+
+   .navigation ul{
+    display: block;
+    width: 100%;
+    
+   }
+
+   .navigation ul li{
+    margin-top: 10px;
+   }
+
+   .history{
+    display: block;
+    text-align: center;
+   }
+
+   .history img{
+    width: 300px;
+   }
+
+   .history p{
+font-size: 18px;
+   }
+
+   .history .header-1{
+    font-size: 17px;
+   }
+
+   .images{
+    width: 90%;
+    margin-right: 30px;
+    padding: 10px;
+   }
+
+   .img-1,.img-2,.img-3,.img-4,.img-5,.img-6,.img-7,.img-8{
+    width: 350px;
+   }
+
+.men-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.men1,.men2,.men3,.men4,.men5,.men6,.men7,.men8{
+    width: 95%;
+}
+
+.start{
+    display: block;
+    width: 100%;
+}
+
+.start-1 button{
+    width: 400px;
+}
+
+.start-2{
+    width: 100%;
+}
+
+#premium{
+    margin-top: 20px;
+    width: 300px;
+    border-radius: 50%;
+    margin-right: 30px;
+}
+
+form{
+    width: 90%;
+}
+}
+</style>
+    <!-- <link rel="stylesheet" href="shoes.css"> -->
+    <title>shoes wholesalers</title>
+</head>
+<body>
+<br>
+<header class="main">
+    <div class="logo">
+        <img src="shoes logo.jpg" alt="">
+    </div>
+    <div class="search-tab">
+    <label for="search" id="label">search:</label>
+    <input type="text" placeholder="search anything?..." id="search">
+    <i class='bx bx-search'></i>
+</div>
+</header>
+
+
+    <nav class="navigation">
+        <div class="home">
+            <i class='bx bx-home'></i>
+            <a href="#">Home</a>
+        </div>
+        <ul>
+            <li><a href="#">about</a></li>
+            <li><a href="#">contacts</a></li>
+            <li><a href="new.html">blogs</a></li>
+            <li><a href="#">more</a></li>
+        </ul>
+    </nav>
+    <br>
+    <br>
+    <div class="history">
+        <img src="leon.png.jpg" alt="leon kamau">
+        <div class="content">
+            <h1>Kamau leon`s shoes palace.</h1>
+            <p>Get any type of shoes from anywhere  in kenya</p>
+            <p>Contact us via our number, email adress or visit our website.</p>
+        </div>
+    </div>
+<br>
+<div class="head-1"><h1>All lady wear shoes available!</h1></div>
+<br>
+    <div class="images">
+        <div class="img-1">
+        <img src="https://vestesnovas.com/cdn/shop/files/genuine-leather-womens-casual-silver-sneakers-lace-up-athletic-flats-179152.webp?v=1715790138&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>1999Ksh.</h1>
+        <button id="btn">buy now?</button>
+        <p id="output"></p>
+
+    </div>
+    <div class="img-2">
+        <img src="https://vestesnovas.com/cdn/shop/files/eltheattlco-rhinestone-stiletto-transparent-high-heels-summer-elegance-490819.webp?v=1715790131&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>1750Ksh.</h1>
+        <button id="btn">buy now?</button>
+<p id="output"></p>
+    </div>
+    <div class="img-3">
+        <img src="https://vestesnovas.com/cdn/shop/files/luxurious-italian-leather-ballet-flats-for-women-comfortable-and-stylish-designer-shoes-564218.webp?v=1715691767&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>2100Ksh.</h1>
+        <button id="btn">buy now?</button>
+
+    </div>
+    <div class="img-4">
+        <img src="https://vestesnovas.com/cdn/shop/files/oxfords-mules-slides-female-stylish-slippers-732045.jpg?v=1715691771&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>21679Ksh.</h1>
+        <button id="btn">buy now?</button>
+
+    </div>
+    <div class="img-5">
+        <img src="https://vestesnovas.com/cdn/shop/files/french-bow-ballet-flats-satin-ballet-flats-and-ballerina-shoes-250065.jpg?v=1715691757&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>2050Ksh.</h1>
+        <button id="btn">buy now?</button>
+
+    </div>
+    <div class="img-6">
+        <img src="https://vestesnovas.com/cdn/shop/files/stylish-and-cozy-womens-autumn-2023-mary-jane-shoes-746939.webp?v=1715691874&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>3000Ksh.</h1>
+        <button id="btn">buy now?</button>
+
+    </div>
+    <div class="img-7">
+        <img src="https://vestesnovas.com/cdn/shop/files/2024-transparent-mesh-slingback-sandals-for-women-929946.webp?v=1719518832&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>1999Ksh.</h1>
+        <button id="btn">buy now?</button>
+
+    </div>
+    <div class="img-8">
+        <img src="https://vestesnovas.com/cdn/shop/files/2024-celebrity-style-camellia-buckle-high-heel-sandals-for-women-105568.webp?v=1715790132&width=360" alt="">
+        <p>lady wear.</p>
+        <h1>2000Ksh.</h1>
+        <button id="btn">buy now?</button>
+    </div>
+    </div>
+<br>
+<br>
+<br>
+    <div class="head-2"><h1>All men shoes also available.</h1></div>
+    <br>
+    <br>
+    <div class="men-container">
+        <div class="men1"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/1561/5725/herring_dune_in_sand_suede_3_med.jpg" alt="">
+        <p>men`s shoe.</p>
+        <h1>2,900Ksh.</h1>
+        <button id="btn">buy now?</button>
+        </div>
+        <div class="men2"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/4872/22948/herring_bridges_in_black_waxy_calf_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>3,500Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men3"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/4846/22810/herring_cookham_in_black_calf_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>3,000Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men4"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/1557/6732/herring_fowey_in_navy_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>4,500Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men5"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/4804/22695/herring_ibiza_in_cognac_calf_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>3,100Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men6"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/6/1052/3540/herring_sienna_ii_in_burgundy_polished_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>3,200Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men7"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/51/892/2948/sebago_clovehitch_in_walnut_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>2,400Ksh.</h1>
+            <button id="btn">buy now?</button>
+        </div>
+        <div class="men8"><img src="https://assets.herringshoes.co.uk/_shop/imagelib/61/3957/18932/red_wing_6-inch_classic_moc_in_russet_taos_irish_setter_3_med.jpg" alt="">
+            <p>men`s shoe.</p>
+            <h1>2,500Ksh.</h1>
+             <button id="btn">buy now?</button>
+        </div>
+    </div>
+        <br><br><br>
+        <div class="star">
+            <!-- this container or saewgment allows you to buy and see items in this website -->
+             <div class="start-1">
+                <button>get started &nbsp;&nbsp;&nbsp; ++++</button>
+             </div>
+             <br><br><br>
+             <div class="start-2">
+                <img id="premium" src="premium graph.avif" alt="">
+
+                <div>
+                    <h1>createv an account to allow you buy and sell.</h1>
+                    <p>decide on how to sell ussing the historical sales data for every item on our market place</p>
+                    <p><a href="#">how can i get these shoes?</a></p>
+                </div>
+             </div>
+        </div>
+    <br><br><br>
+    <form action="">
+        <h1>fill in the form to log in</h1>
+        <div class="div1">
+            <label for="fname">firstname:</label>
+            <br>
+        <input type="text" placeholder="fname" name="leon" id="fname">
+        <i class='bx bx-child'></i>
+    </div>
+    <br>
+    <div class="div2">
+        <label for="snane">secondname:</label>
+        <br>
+        <input type="text" placeholder="sname"  name="leon" id="sname">
+        <i class='bx bx-child'></i>
+    </div>
+    <br>
+    <div class="div3">
+        <label for="password">password:</label>
+        <br>
+        <input type="password" placeholder="********" id="pass">
+        <i class='bx bx-lock-alt'></i>
+    </div>
+    <br>
+    <div>
+        <label for="pawword"> confirm p:</label>
+        <br>
+        <input type="password" placeholder="********" id="pass1">
+        <i class='bx bx-lock-alt'></i>
+    </div>
+    <br>
+    <div class="checked">
+        <div id="paragraph"><input type="checkbox">remember me?</div>
+        <p><a href="#">don`t have an account yet?</a></p>
+    </div>
+    <br>
+    <button type="submit" id="submit"> LOG IN</button>
+    </form>
+    <br>
+    <script src="shoes.js"></script>
+</body>
+</html>
